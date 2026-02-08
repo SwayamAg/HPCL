@@ -1,0 +1,34 @@
+# Env and secrets
+.env
+.env.local
+*.env
+
+# Virtual env
+.HPCL/
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Temp / debug
+*.log
+*.tmp
+*.temp
+tempCodeRunnerFile.py
