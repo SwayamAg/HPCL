@@ -19,10 +19,14 @@ __pycache__/
 .eggs/
 dist/
 build/
+.pytest_cache/
+.coverage
+htmlcov/
 
 # IDE / OS
 .idea/
 .vscode/
+.cursor/
 *.swp
 .DS_Store
 Thumbs.db
@@ -32,3 +36,7 @@ Thumbs.db
 *.tmp
 *.temp
 tempCodeRunnerFile.py
+
+# Internal authoring skills (README overview lives in README.md; deep docs go in docs/)
+README_Skill.md
+*_Skill.md

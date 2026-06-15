@@ -2,7 +2,4 @@ fastapi
 uvicorn
 python-dotenv
 openai
-requests
 pydantic
-sqlalchemy
-twilio
