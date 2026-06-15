@@ -224,13 +224,8 @@ Non-industrial text returns `{ "status": "ignored", "message": "Not an industria
 
 ## Author
 
-**Swayam Agarwal**
+- **Name:** Swayam Agarwal
+- **LinkedIn:** [swayam-agarwal](https://www.linkedin.com/in/swayam-agarwal/)
+- **GitHub:** [SwayamAg](https://github.com/SwayamAg)
+- **Email:** [swayamagarwal19@gmail.com](mailto:swayamagarwal19@gmail.com)
 
-- GitHub: [@SwayamAg](https://github.com/SwayamAg)
-- Email: [swayamagarwal19@gmail.com](mailto:swayamagarwal19@gmail.com)
-
----
-
-## License
-
-No `LICENSE` file is included in this repository yet. Contact the author before redistribution or commercial use.
